@@ -6,7 +6,7 @@
     "start": "ng serve --port 1234",
     "build": "ng build",
     "cache:info": "ng cache info",
-    "postbuild": "cp dist/index.html dist/404.html",
+    "postbuild": "node scripts/postbuild.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
