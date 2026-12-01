@@ -49,6 +49,11 @@
       <textarea formControlName="message" id="message" required rows="5" class="p-2 mt-2"></textarea>
     </div>
 
+    <div class="visually-hidden" aria-hidden="true">
+      <label for="website">Ne pas remplir</label>
+      <input type="text" formControlName="website" id="website" tabindex="-1" autocomplete="off" />
+    </div>
+
     <button type="submit" [disabled]="form.invalid" class="py-3 px-5 text-uppercase fw-bold">Envoyer</button>
   </form>
 

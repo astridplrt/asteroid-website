@@ -1,0 +1,15 @@
+# Contact form backend for astridpolart.com.
+# Deploy with: cd worker && wrangler deploy
+name = "asteroid-contact"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+account_id = "62225a461fa6b13606d48fe31b56b337"
+workers_dev = false
+routes = [{ pattern = "astridpolart.com/api/contact", zone_name = "astridpolart.com" }]
+
+[vars]
+MAIL_TO = "astrid.polart@gmail.com"
+MAIL_FROM = "contact@astridpolart.com"
+
+[[send_email]]
+name = "EMAIL"
